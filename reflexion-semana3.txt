@@ -1,0 +1,1 @@
+Es importante porque herramientas como Git permiten guardar y controlar los cambios realizados en un proyecto. Esto ayuda a trabajar en equipo, recuperar versiones anteriores si ocurre un error y mantener el proyecto organizado y seguro.
